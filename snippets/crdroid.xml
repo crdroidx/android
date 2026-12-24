@@ -15,4 +15,7 @@
 
   <!-- crDroid additions -->
   <project path="android" name="crdroidx/android" remote="crdroid" />
+
+  <project path="vendor/addons" name="crdroidx/android_vendor_addons" remote="crdroid" />
+
 </manifest>
