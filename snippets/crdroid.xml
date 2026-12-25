@@ -36,6 +36,7 @@
 
   <project path="lineage-sdk" name="crdroidx/android_lineage-sdk" remote="crdroid" />
 
+  <project path="packages/apps/crDroidSettings" name="crdroidx/android_packages_apps_crDroidSettings" remote="crdroid" />
   <project path="packages/apps/LineageParts" name="crdroidx/android_packages_apps_LineageParts" remote="crdroid" />
   <project path="packages/apps/Matlog" name="crdroidx/android_packages_apps_Matlog" remote="crdroid" />
   <project path="packages/apps/Settings" name="crdroidx/android_packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="crdroid" />
