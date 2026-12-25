@@ -30,6 +30,8 @@
 
   <project path="device/lineage/sepolicy" name="crdroidx/android_device_crdroid_sepolicy" remote="crdroid" />
 
+  <project path="external/rust/crates/openssl" name="crdroidx/android_external_rust_crates_openssl" groups="pdk" remote="crdroid" />
+
   <project path="frameworks/av" name="crdroidx/android_frameworks_av" groups="pdk,sysui-studio" remote="crdroid" />
   <project path="frameworks/base" name="crdroidx/android_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="crdroid" />
   <project path="frameworks/native" name="crdroidx/android_frameworks_native" groups="pdk,sysui-studio" remote="crdroid" />
@@ -37,13 +39,16 @@
   <project path="lineage-sdk" name="crdroidx/android_lineage-sdk" remote="crdroid" />
 
   <project path="packages/apps/crDroidSettings" name="crdroidx/android_packages_apps_crDroidSettings" remote="crdroid" />
+  <project path="packages/apps/GameSpace" name="crdroidx/android_packages_apps_GameSpace" remote="crdroid" />
   <project path="packages/apps/LineageParts" name="crdroidx/android_packages_apps_LineageParts" remote="crdroid" />
   <project path="packages/apps/Matlog" name="crdroidx/android_packages_apps_Matlog" remote="crdroid" />
+  <project path="packages/apps/Sandbox" name="crdroidx/android_packages_apps_Sandbox" remote="crdroid" />
   <project path="packages/apps/Settings" name="crdroidx/android_packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="crdroid" />
   <project path="packages/resources/apps" name="crdroidandroid/android_packages_resources_apps" remote="crdroid" />
   <project path="packages/services/OmniJaws" name="crdroidx/android_packages_services_OmniJaws" remote="crdroid" />
 
   <project path="system/core" name="crdroidx/android_system_core" groups="pdk" remote="crdroid" />
+  <project path="system/security" name="crdroidx/android_system_security" groups="pdk" remote="crdroid" />
   <project path="system/sepolicy" name="crdroidx/android_system_sepolicy" groups="pdk" remote="crdroid" />
 
   <project path="vendor/addons" name="crdroidx/android_vendor_addons" remote="crdroid" />
