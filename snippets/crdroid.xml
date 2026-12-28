@@ -38,6 +38,8 @@
   <project path="frameworks/base" name="crdroidx/android_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="crdroid" />
   <project path="frameworks/native" name="crdroidx/android_frameworks_native" groups="pdk,sysui-studio" remote="crdroid" />
 
+  <project path="hardware/lineage/wfd" name="crdroidx/android_hardware_lineage_wfd" remote="crdroid" />
+
   <project path="lineage-sdk" name="crdroidx/android_lineage-sdk" remote="crdroid" />
 
   <project path="packages/apps/ColumbusService" name="crdroidandroid/android_packages_apps_ColumbusService" remote="crdroid" />
