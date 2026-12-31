@@ -59,6 +59,7 @@
   <project path="packages/apps/SetupWizard" name="crdroidx/android_packages_apps_SetupWizard" remote="crdroid" />
   <project path="packages/apps/ThemeStore" name="crdroidx/android_packages_apps_ThemeStore" remote="crdroid" />
   <project path="packages/modules/Bluetooth" name="crdroidx/android_packages_modules_Bluetooth" groups="pdk" remote="crdroid" />
+  <project path="packages/modules/Connectivity" name="crdroidx/android_packages_modules_Connectivity" groups="pdk-cw-fs,pdk-fs" remote="crdroid" />
   <project path="packages/modules/Wifi" name="crdroidx/android_packages_modules_Wifi" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="crdroid" />
   <project path="packages/resources/apps" name="crdroidandroid/android_packages_resources_apps" remote="crdroid" />
   <project path="packages/services/OmniJaws" name="crdroidx/android_packages_services_OmniJaws" remote="crdroid" />
